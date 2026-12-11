@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-190910-2A30-LeastTotalsForPartitionConvexityIndices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $k\\ge 2$, determine the least positive integer $m(k)$ for which a partition of $m(k)$ has convexity index exactly $k$. Give a rule that can be evaluated for every such $k$, and prove that its output is attained and that every smaller positive total lacks a partition of index $k$.\n\nShlyk reports first totals of $4$, $15$, $36$, and $80$ for indices $2$, $3$, $4$, and $5$, respectively. Determine the exact value at $k=6$ in particular. Shlyk asks whether this first total is “only slightly greater than 160,” an informal comparison with $160$.",
+          "title": "Least totals for convexity indices of integer partitions",
+          "value": "The answer gives the first total at which each exact convexity index occurs. It certifies occurrence at the returned total and excludes occurrence at every smaller positive total, including for index six."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 2$，求使得某个整数划分的凸性指标恰为 $k$ 的最小正整数总数 $m(k)$。给出对每个这样的 $k$ 都能求出结果的规则，并证明所得总数上确有凸性指标为 $k$ 的划分，且每个更小的正整数总数上都没有这样的划分。\n\nShlyk 报告指标 $2$、$3$、$4$、$5$ 首次出现的总数分别为 $4$、$15$、$36$、$80$。特别地，求出 $k=6$ 时的精确值。Shlyk 还问，这个最小总数是否“仅略大于一百六十”。原文以这句话定性地与 $160$ 作比较。",
+          "title": "整数划分各凸性指标首次出现的最小总数",
+          "value": "解答给出每个精确凸性指标首次出现的总数，证明在所得总数上确实出现，并逐一排除所有更小的正整数总数。指标六也在此范围内。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Vladimir A. Shlyk"
+        ],
+        "locator": "Section Four, printed page fifteen, the paragraph asking for the minimum total and singling out index six. The multiplicity-vector convention is in Section One, subsection One. The convexity index is defined in Section One, subsection Two and at the start of Section Three. The representation is displayed in Equation Twelve in Section Three, subsection One.",
+        "path": "README.md",
+        "prior_credit": "Vladimir A. Shlyk posed the question, reported the first totals for indices two through five, and highlighted index six in the preprint released on November 18, 2026. The TrureTuring team proved the related eventual occurrence theorem for every index.",
+        "revision": "1e3b55aad32f12a702c80d96bdf3f588a3394807",
+        "sha256": "839ceea783d99a6adf122f5ded337f08bbd1e7dedcf96bc8d05683121fdbdc9e"
+      },
+      "state": "preparing",
+      "target_digest": "106770015ac90726b387d57befa183aaad37b648817fc0ca28c55c6f62dc7ffe"
+    }
+  }
 }
